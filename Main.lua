@@ -39,9 +39,25 @@ local Window = Rayfield:CreateWindow({
    }
 })
 
-local Button = Tab:CreateButton({
-   Name = "",
+local MainTab = Window:CreateTab("Main", 4483362458) -- Title, Image
+local ScriptTab = Window:CreateTab("script", 4483362458) -- Title, Image
+
+local Section = Tab:CreateSection("Blox fruit")
+
+local Button = ScriptTab:CreateButton({
+   Name = "Quantum Onyx",
    Callback = function()
-   -- The function that takes place when the button is pressed
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/flazhy/QuantumOnyx/refs/heads/main/QuantumOnyx.lua"))()
    end,
 })
+
+local Divider = Tab:CreateDivider()
+
+local Button = ScriptTab:CreateButton({
+   Name = "Copy of Quantum Onyx",
+   Callback = function()
+   loadstring(game:HttpGet("https://raw.githubusercontent.com/ConsoleCrazeApp/Copy-of-Quantum-Onyx-Project/refs/heads/main/QuantumOnyx.lua"))()
+   end,
+})
+
+local Section = Tab:CreateSection("Utillities")
